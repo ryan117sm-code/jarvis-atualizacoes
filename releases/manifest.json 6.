@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "version": "6.7.40",
+  "package_url": "https://raw.githubusercontent.com/ryan117sm-code/jarvis-atualizacoes/main/releases/JARVIS_6.7.40.zip",
+  "sha256": "e17e98229df8f14ce447055c2f4fc783ea618998e223a563dda1e7d946f4387f",
+  "smoke_tests": [
+    "testes_atualizador_6739.py"
+  ]
+}
+
